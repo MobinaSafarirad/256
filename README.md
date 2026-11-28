@@ -5,7 +5,7 @@ happy programmer's day. compress [challenge.b64](https://github.com/birlug/256/r
 this is a [Hutter Prize](http://prize.hutter1.net/) style contest, but not for general compression.
 
 - ai is allowed, but dumping the file into a model is expensive. finding the structure is what pays.
-- any language. You ship a repo with a `Dockerfile` that builds and runs your answer.
+- any language. You ship a repo with a `Dockerfile` that builds and runs the output.
 
 ## Score
 
